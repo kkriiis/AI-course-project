@@ -1,0 +1,145 @@
+{
+  "skills": {
+    "arbor-agent-coordinator": {
+      "computedHash": "0e9e4b785e1374d215fa1ec1a93ffb47efe0ca816f27d3e48a69c44e9aaac873",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-executor": {
+      "computedHash": "00483268c86f82d7816ba473f8dedffa7c2e2f339001cce0545de20a09623e73",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-ideate": {
+      "computedHash": "16db7eaea709e966ab761cc895cbc21967b84d22c7ee24b06147e6bd22d6ebcb",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-merge-eval": {
+      "computedHash": "ee3c0e272a5e0389790c153b79c5b66f3028e0c0d11a96b1d87ccc41ea3bcddf",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-orchestrator": {
+      "computedHash": "802dc3d72075aae9035aaa80f7c90be2ee9eef219b5178e67e1da4db0449cac2",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-plugins-hitl-budget": {
+      "computedHash": "d550630cb19678140522154446114dc53ef7890d5ce2aa4e13544f50db712731",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-resume-report": {
+      "computedHash": "d91f4b3a3357dd5498fc257d3a48916031342dfa4d895627b4796862c9986695",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-search": {
+      "computedHash": "5f4ebc1a15ea13dbd4c1aed52c6f1cbbe8a6705e32a4ba5def5fcf4df3185484",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-setup-intake": {
+      "computedHash": "229bb43e4751df9c16910bc32319ee319cd454e51fbcc9255b05139a6f120509",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-tools": {
+      "computedHash": "73225728e0f845aff91d92b558a98d40be960caab793866fc8d01ce1902463b6",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-research-agent": {
+      "computedHash": "ef0bef88695826dfa4aff695679dff5db9f42ae093c9063c115dcde807f4f657",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-agent-chat": {
+      "computedHash": "7ddcd9a3a3c4f2f9eac84055d4fe198024c7576ebf97ea95a21168a9c5111c54",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-arbor-autoresearch": {
+      "computedHash": "40e85c69e96cc4db1fe9cbc154439879997881200cb6233987597954a19e0c55",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-card-autoresearch": {
+      "computedHash": "e32dc81c343bb581edbe8397e73bc039d0ef3aa0e9220f92f4163062683d63c9",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-create-project-skill": {
+      "computedHash": "35db00b7e5f4593a260a1260926b86ee93d23472dcf076a74b8222c49875a99d",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-cryri-jobs": {
+      "computedHash": "f37d290c69ac47f94139aae06f81c0831d0ffcbd57a9ad9069a4bb90655c96c8",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-done-research": {
+      "computedHash": "c3f15789087605310edffc8ba52d91bcf3c3647d9bdb71f50a046e40c9c4809a",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-execute-card": {
+      "computedHash": "fe8bb26e6e627f59e33a69105fc6c76ccd72f5d575e6b5686d554342251f229d",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-grill-experiment": {
+      "computedHash": "ef9c8bf5e1e0371e358c25fe47ad33e8eb42e7ceb3aabd67e1ce62c4a637a1ef",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-knowledge-curator": {
+      "computedHash": "f48507f515a2ea10880a87db496dc3ae7184262992d6d594619d3daf3dcb0dd7",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-paper": {
+      "computedHash": "d5ab8857c6758580cc15da77e117b8e05b525ef772c2488caa1f31c1933bea8c",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-project-onboard": {
+      "computedHash": "c619e25472a0d9336e0166ad9d7176e92e5e80cbc944ac6a4ace47aa91201a20",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-project-sync": {
+      "computedHash": "3ebd16207b383b070b678454036044fe2e1555248c3ef1d204f0d31de0ec1aa2",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-prose-style": {
+      "computedHash": "9c3855e1bcc3634230c666cf4db0ded26f99f81cb8769f6afff50af0101ec859",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-reader-rewrite": {
+      "computedHash": "626c0a7c08fffce94e9dd438c082b39c4d22de796bac18831382dda1098d9368",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-related-work": {
+      "computedHash": "910cf50e0444c13ef194497e8cb8c0e5f5763d276c67698f412a054a97de63eb",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-report-review": {
+      "computedHash": "26c243aa07570495651312dc8db5d1ab67673bf244d2e353c24ebb64f31a08c8",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "literature-cluster-orchestrator": {
+      "computedHash": "7d4a05a33f29a19b4960a499da1b29f18202fb1cf1c82248c403b197e150b56c",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}

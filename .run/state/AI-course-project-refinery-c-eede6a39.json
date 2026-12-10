@@ -1,0 +1,15 @@
+﻿{
+    "debugger":  {
+                     "last_check":  "2026-12-11T01:18:38.6518632+03:00",
+                     "pending_recommendation":  "Не запускать ноутбук целиком: он работает со старыми данными и перезаписывает Excel; проверить наличие решателя и данных."
+                 },
+    "researcher_watch":  {
+                             "phase":  "data_audit",
+                             "last_check":  "2026-12-11T01:18:38.6445196+03:00",
+                             "tick":  0,
+                             "last_summary":  "Проверяются выгрузки и применимость АСФ; характеристики сценариев и цены внутренних передач не подтверждены."
+                         },
+    "card_id":  "c-eede6a39",
+    "training_status":  "running",
+    "project_id":  "AI-course-project-refinery"
+}
